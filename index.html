@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TallyWithTax — Master Tally, GST & Taxation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/darktheme.css">
+    <link rel="stylesheet" href="./css/navbar.css">
+    <link rel="stylesheet" href="./css/hero-page.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ── Navbar ──────────────────────────────────────────────── -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <a href="#" class="nav-logo" aria-label="TallyWithTax home">
+            <div class="nav-logo-mark" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="6" height="6" rx="1.5" fill="white" opacity="0.9" />
+                    <rect x="10" y="2" width="6" height="6" rx="1.5" fill="white" opacity="0.6" />
+                    <rect x="2" y="10" width="6" height="6" rx="1.5" fill="white" opacity="0.6" />
+                    <rect x="10" y="10" width="6" height="6" rx="1.5" fill="white" opacity="0.35" />
+                </svg>
+            </div>
+            <h3>Tally<span>WithTax</span></h3>
+        </a>
+        <div class="nav-menu">
+            <ul class="nav-links" aria-label="Navigation links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                    <span class="toggle-slider"></span>
+
+                    <svg class="icon moon-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+
+                    <svg class="icon sun-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2" />
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                    </svg>
+                </button>
+                <a href="#" class="btn-primary">Enroll Now <span class="btn-arrow" aria-hidden="true">→</span></a>
+            </div>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">
+            ☰
+        </button>
+    </nav>
+
+    <!-- ── Hero ────────────────────────────────────────────────── -->
+    <section class="hero" aria-label="Hero section">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="grid-overlay"></div>
+            <div class="radial-glow"></div>
+            <div class="radial-glow-2"></div>
+        </div>
+
+        <div class="hero-inner">
+            <div class="hero-left">
+                <div class="badge fade-up" aria-label="New: Updated for FY 2025-26">
+                    <span aria-hidden="true"></span>
+                    Updated for FY 2025–26
+                </div>
+                <h1 class="hero-heading fade-up">
+                    Master Tally,<br>
+                    <em>GST &amp; Taxation</em><br>
+                    the right way.
+                </h1>
+                <p class="hero-desc fade-up">
+                    Industry-ready accounting training for students, professionals, and businesses. Learn from
+                    practitioners who file returns daily.
+                </p>
+                <div class="hero-ctas fade-up">
+                    <a href="#" class="btn-hero-primary">
+                        Explore courses <span class="btn-arrow" aria-hidden="true">→</span>
+                    </a>
+                    <a href="#" class="btn-hero-secondary">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <circle cx="8" cy="8" r="7" stroke="#475569" stroke-width="1.2" />
+                            <polygon points="6.5,5.5 11,8 6.5,10.5" fill="#475569" />
+                        </svg>
+                        Watch demo
+                    </a>
+                </div>
+                <div class="trust-row fade-up" role="list" aria-label="Trust indicators">
+                    <div class="trust-item" role="listitem">
+                        <div class="trust-icon blue" aria-hidden="true">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M8 1.5L2 4.5V8.5C2 11.5 4.67 14.3 8 15C11.33 14.3 14 11.5 14 8.5V4.5L8 1.5Z"
+                                    fill="#1E88E5" opacity="0.15" stroke="#1E88E5" stroke-width="1.2" />
+                                <path d="M5.5 8L7 9.5L10.5 6" stroke="#1E88E5" stroke-width="1.5"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="trust-label">2,000+</div>
+                            <div class="trust-sub">Students trained</div>
+                        </div>
+                    </div>
+                    <div class="trust-divider" aria-hidden="true"></div>
+                    <div class="trust-item" role="listitem">
+                        <div class="trust-icon amber" aria-hidden="true">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M8 2L9.5 5.8H13.5L10.3 8.1L11.5 12L8 9.7L4.5 12L5.7 8.1L2.5 5.8H6.5L8 2Z"
+                                    fill="#F59E0B" opacity="0.8" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="trust-label">15,000+</div>
+                            <div class="trust-sub">Instagram Followers</div>
+                        </div>
+                    </div>
+                    <div class="trust-divider" aria-hidden="true"></div>
+                    <div class="trust-item" role="listitem">
+                        <div class="trust-icon green" aria-hidden="true">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M3 8.5L5.5 11.5L13 4.5" stroke="#00C48C" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="trust-label">100% Practical</div>
+                            <div class="trust-sub">Live case studies</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right column — Dashboard -->
+            <div class="hero-right fade-in-right" aria-hidden="true">
+                <div class="dashboard-wrap" id="dashboardWrap">
+                    <!-- Main dashboard card -->
+                    <div class="dash-main">
+                        <div class="dash-header">
+                            <span class="dash-title">Accounting Overview</span>
+                            <span class="dash-period">Q1 FY 2025–26</span>
+                        </div>
+                        <div class="dash-stats">
+                            <div class="dash-stat">
+                                <div class="dash-stat-label">Revenue</div>
+                                <div class="dash-stat-value">₹8.4L</div>
+                                <div class="dash-stat-delta">↑ 12.3%</div>
+                            </div>
+                            <div class="dash-stat">
+                                <div class="dash-stat-label">GST Due</div>
+                                <div class="dash-stat-value">₹1.2L</div>
+                                <div class="dash-stat-delta" style="color: #F59E0B;">Due 20 Apr</div>
+                            </div>
+                            <div class="dash-stat">
+                                <div class="dash-stat-label">TDS Filed</div>
+                                <div class="dash-stat-value">₹34K</div>
+                                <div class="dash-stat-delta">↑ Filed</div>
+                            </div>
+                        </div>
+                        <!-- Bar chart -->
+                        <div class="mini-chart" aria-label="Monthly revenue chart">
+                            <div class="bar" style="height:35%"></div>
+                            <div class="bar" style="height:52%"></div>
+                            <div class="bar" style="height:42%"></div>
+                            <div class="bar" style="height:68%"></div>
+                            <div class="bar active" style="height:80%"></div>
+                            <div class="bar" style="height:60%"></div>
+                            <div class="bar" style="height:75%"></div>
+                            <div class="bar" style="height:55%"></div>
+                            <div class="bar active" style="height:90%"></div>
+                            <div class="bar" style="height:72%"></div>
+                            <div class="bar" style="height:65%"></div>
+                            <div class="bar" style="height:48%"></div>
+                        </div>
+                        <div class="sparkline-row">
+                            <span class="spark-label">Net Profit</span>
+                            <svg class="spark-svg" viewBox="0 0 120 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <polyline points="0,22 15,18 30,20 45,12 60,14 75,8 90,10 105,5 120,3" stroke="#00C48C"
+                                    stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                                <polyline points="0,22 15,18 30,20 45,12 60,14 75,8 90,10 105,5 120,3 120,28 0,28"
+                                    fill="rgba(0,196,140,0.08)" />
+                            </svg>
+                            <span class="spark-val">+18.4%</span>
+                        </div>
+                    </div>
+
+                    <!-- Floating: GST Filed card -->
+                    <div class="float-success">
+                        <div class="float-icon-wrap green">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M3.5 9.5L7 13L14.5 5.5" stroke="#00C48C" stroke-width="1.8"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="float-label">GST Return Filed</div>
+                            <div class="float-sub">GSTR-3B • ₹45,200 paid</div>
+                        </div>
+                    </div>
+
+                    <!-- Floating: Income Tax card -->
+                    <div class="float-tax">
+                        <div class="float-tax-header">
+                            <div class="float-icon-wrap blue" style="width:28px;height:28px;border-radius:7px;">
+                                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                    <rect x="1" y="3" width="12" height="9" rx="1.5" stroke="#1E88E5"
+                                        stroke-width="1.2" />
+                                    <path d="M4 7H10M4 9.5H7.5" stroke="#1E88E5" stroke-width="1.2"
+                                        stroke-linecap="round" />
+                                    <path d="M4 1.5V4.5M10 1.5V4.5" stroke="#1E88E5" stroke-width="1.2"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <span class="float-tax-title">ITR Preparation</span>
+                        </div>
+                        <div class="tax-progress-row">
+                            <span class="tax-progress-label">Documents</span>
+                            <div class="tax-progress-bar">
+                                <div class="tax-progress-fill" style="width:100%;background:#00C48C;"></div>
+                            </div>
+                            <span class="tax-progress-pct" style="color:#00C48C;">Done</span>
+                        </div>
+                        <div class="tax-progress-row">
+                            <span class="tax-progress-label">Computation</span>
+                            <div class="tax-progress-bar">
+                                <div class="tax-progress-fill" style="width:80%;background:#1E88E5;"></div>
+                            </div>
+                            <span class="tax-progress-pct" style="color:#1E88E5;">80%</span>
+                        </div>
+                        <div class="tax-progress-row">
+                            <span class="tax-progress-label">E-filing</span>
+                            <div class="tax-progress-bar">
+                                <div class="tax-progress-fill" style="width:30%;background:#F59E0B;"></div>
+                            </div>
+                            <span class="tax-progress-pct" style="color:#F59E0B;">30%</span>
+                        </div>
+                    </div>
+
+                    <!-- Floating: Invoice card -->
+                    <div class="float-invoice">
+                        <div class="invoice-row">
+                            <span class="invoice-label">Invoice #INV-2847</span>
+                        </div>
+                        <div class="invoice-val">₹1,18,000</div>
+                        <div class="invoice-badge">
+                            <svg width="8" height="8" viewBox="0 0 8 8" fill="none">
+                                <circle cx="4" cy="4" r="3" fill="#00C48C" />
+                            </svg>
+                            Generated &amp; sent
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Tutor Section ───────────────────────────────────────── -->
+    <section class="sec-teachers" id="tutor">
+        <div class="sec-container">
+            <!-- Section Header -->
+            <div class="sec-header">
+                <h2 class="sec-title">Meet your <em>mentor</em></h2>
+                <p class="sec-subtitle">Learn directly from industry veterans who bring real-world business scenarios into
+                    the classroom.</p>
+            </div>
+
+            <!-- Tutor Profile Card -->
+            <div class="tutor-card">
+                <div class="tutor-grid">
+
+                    <!-- Left: Visual Profile -->
+                    <div class="tutor-visual">
+                        <div class="tutor-image-container">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800"
+                                alt="Lead Instructor" class="tutor-img">
+                            <div class="tutor-verified-float">
+                                <span class="verified-icon">✓</span>
+                                Verified Expert
+                            </div>
+                        </div>
+                        <div class="tutor-stats-mini">
+                            <div class="tstat">
+                                <strong>10+</strong>
+                                <span>Years Exp.</span>
+                            </div>
+                            <div class="tstat-divider"></div>
+                            <div class="tstat">
+                                <strong>5k+</strong>
+                                <span>Students</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Content & Expertise -->
+                    <div class="tutor-content">
+                        <div class="tutor-header-main">
+                            <h3 class="tutor-name">Mr. CA Ankit Sharma</h3>
+                            <p class="tutor-title">Senior Lead Instructor & Technical Consultant</p>
+                            <div class="tutor-rating">
+                                <span class="tutor-stars">★★★★★</span>
+                                <span class="tutor-rating-val">4.9/5 Instructor Rating</span>
+                            </div>
+                        </div>
+
+                        <p class="tutor-bio">
+                            With over a decade of experience in corporate taxation and industrial accounting, Ankit
+                            specializes in bridging the gap between academic theory and practical business application. He
+                            has helped over 5,000 students secure roles in top-tier accounting firms.
+                        </p>
+
+                        <div class="tutor-expertise">
+                            <h4 class="expertise-label">Specializations</h4>
+                            <div class="expertise-chips">
+                                <span class="chip">Tally Prime</span>
+                                <span class="chip">GST Filing</span>
+                                <span class="chip">Income Tax</span>
+                                <span class="chip">Payroll Management</span>
+                                <span class="chip">Business Audit</span>
+                                <span class="chip">Advanced Excel</span>
+                            </div>
+                        </div>
+
+                        <div class="tutor-footer-actions">
+                            <a href="#enroll" class="btn-tutor-primary">Book a Free Demo</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials -->
+    <section class="sec-reviews" id="testimonials">
+        <div class="sec-container">
+            <!-- Section Header -->
+            <div class="sec-header">
+                <h2 class="sec-title">What our <em>students</em> say</h2>
+                <p class="sec-subtitle">Join thousands of professionals who have transformed their careers through our
+                    industry-leading certification programs.</p>
+            </div>
+    
+            <!-- Reviews Grid -->
+            <div class="reviews-grid">
+    
+                <!-- Card 1 -->
+                <div class="review-card">
+                    <div class="review-top">
+                        <div class="review-avatar review-avatar--blue">A</div>
+                        <div class="review-meta">
+                            <h4 class="review-name">Arjun Sharma <span class="verified-badge"></span></h4>
+                            <span class="review-course">Certified Industrial Accountant</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <div class="review-stars">★★★★★</div>
+                        <span class="review-date">2 months ago</span>
+                    </div>
+                    <p class="review-text">"The practical approach to Tally and GST is exactly what I needed. The
+                        instructors didn't just teach the software; they explained the real-world accounting logic behind
+                        every entry."</p>
+                    <div class="review-tag">Google Review</div>
+                </div>
+    
+                <!-- Card 2 -->
+                <div class="review-card review-card--featured">
+                    <div class="review-top">
+                        <div class="review-avatar review-avatar--amber">P</div>
+                        <div class="review-meta">
+                            <h4 class="review-name">Priya Patel <span class="verified-badge"></span></h4>
+                            <span class="review-course">Tally Prime Expert</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <div class="review-stars">★★★★★</div>
+                        <span class="review-date">3 weeks ago</span>
+                    </div>
+                    <p class="review-text">"Outstanding placement support! Within two weeks of completing my certification,
+                        I landed a role at a top firm. The interview preparation was the game-changer for me."</p>
+                    <div class="review-tag">Google Review</div>
+                </div>
+    
+                <!-- Card 3 -->
+                <div class="review-card">
+                    <div class="review-top">
+                        <div class="review-avatar review-avatar--green">R</div>
+                        <div class="review-meta">
+                            <h4 class="review-name">Rahul Verma <span class="verified-badge"></span></h4>
+                            <span class="review-course">Business Taxation Professional</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <div class="review-stars">★★★★★</div>
+                        <span class="review-date">1 month ago</span>
+                    </div>
+                    <p class="review-text">"Truly professional training environment. The one-to-one doubt clearing sessions
+                        were incredibly helpful for complex GST filing procedures. Highly recommended!"</p>
+                    <div class="review-tag">Google Review</div>
+                </div>
+    
+            </div>
+    
+            <!-- Trust Summary Bar (Google Style) -->
+            <div class="reviews-trust">
+                <div class="reviews-trust-item">
+                    <span class="reviews-trust-number">4.9</span>
+                    <div class="reviews-trust-stars">★★★★★</div>
+                    <span class="reviews-trust-label">Average Student Rating</span>
+                </div>
+                <div class="reviews-trust-divider"></div>
+                <div class="reviews-trust-item">
+                    <span class="reviews-trust-number">1,250+</span>
+                    <span class="reviews-trust-label">Verified Google Reviews</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ─────────────────────────────────────────────────────────────
+    Footer
+    ────────────────────────────────────────────────────────────── -->
+
+    <footer class="footer">
+        <div class="footer-bg">
+            <div class="grid-overlay"></div>
+            <div class="radial-glow"></div>
+        </div>
+
+        <div class="footer-container">
+            <div class="footer-top">
+
+                <!-- Brand -->
+
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <div class="footer-logo-mark">
+                            TW
+                        </div>
+
+                        <div>
+                            <h3>Tally<span>WithTax</span></h3>
+                            <p>
+                                Practical Tally, GST & Income Tax
+                                Training for Students &
+                                Professionals.
+                            </p>
+                        </div>
+                    </a>
+                    <div class="footer-social">
+                        <a href="#">Instagram</a>
+                        <a href="#">YouTube</a>
+                        <a href="#">LinkedIn</a>
+                        <a href="#">WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Courses</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Resources</a>
+                </div>
+
+
+
+                <!-- Courses -->
+
+                <div class="footer-links">
+                    <h4>Courses</h4>
+                    <a href="#">Tally Prime</a>
+                    <a href="#">GST</a>
+                    <a href="#">Income Tax</a>
+                    <a href="#">Accounting</a>
+                    <a href="#">Payroll</a>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="#">GST Calculator</a>
+                    <a href="#">Tax Calendar</a>
+                    <a href="#">Interview Questions</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Downloads</a>
+                </div>
+
+
+
+                <!-- Contact -->
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="#">+91 XXXXX XXXXX</a>
+                    <a href="#">support@tallywithtax.in</a>
+                    <a href="#">New Delhi, India</a>
+                </div>
+            </div>
+
+
+
+            <!-- Newsletter -->
+
+            <div class="footer-newsletter">
+                <div>
+                    <h3>
+                        Stay Updated
+                    </h3>
+
+                    <p>
+                        Weekly GST updates, tax notifications,
+                        accounting tips and practical tutorials.
+                    </p>
+                </div>
+
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button>
+                        Subscribe →
+                    </button>
+                </form>
+            </div>
+
+
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                <p>
+                    © 2026 TallyWithTax. All rights reserved.
+                </p>
+
+                <div>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
